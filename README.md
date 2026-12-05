@@ -13,28 +13,22 @@ BroSuite is an independent and growing ecosystem of modern applications for prod
 
 ## Productivity
 
-| | App | What it does |
-| --- | --- | --- |
-| <a href="https://write.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/WriteBro.png" alt="" width="48"></a> | [WriteBro](https://write.brosuite.net) | Modern word processor |
-| <a href="https://calc.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/CalcBro.png" alt="" width="48"></a> | [CalcBro](https://calc.brosuite.net) | Powerful spreadsheet editor |
-| <a href="https://pitch.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/PitchBro.png" alt="" width="48"></a> | [PitchBro](https://pitch.brosuite.net) | Create and edit presentations |
-| <a href="https://note.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/NoteBro.png" alt="" width="48"></a> | [NoteBro](https://note.brosuite.net) | Capture and organize your ideas |
+<p><a href="https://write.brosuite.net"><img src="https://brosuite.net/icons/WriteBro.png" alt="" width="48"></a> <a href="https://write.brosuite.net"><img src="https://img.shields.io/badge/START%20WriteBro-2563eb?style=for-the-badge" alt="START WriteBro"></a><br>Modern word processor</p>
+<p><a href="https://calc.brosuite.net"><img src="https://brosuite.net/icons/CalcBro.png" alt="" width="48"></a> <a href="https://calc.brosuite.net"><img src="https://img.shields.io/badge/START%20CalcBro-16834a?style=for-the-badge" alt="START CalcBro"></a><br>Powerful spreadsheet editor</p>
+<p><a href="https://pitch.brosuite.net"><img src="https://brosuite.net/icons/PitchBro.png" alt="" width="48"></a> <a href="https://pitch.brosuite.net"><img src="https://img.shields.io/badge/START%20PitchBro-d97706?style=for-the-badge" alt="START PitchBro"></a><br>Create and edit presentations</p>
+<p><a href="https://note.brosuite.net"><img src="https://brosuite.net/icons/NoteBro.png" alt="" width="48"></a> <a href="https://note.brosuite.net"><img src="https://img.shields.io/badge/START%20NoteBro-7c3aed?style=for-the-badge" alt="START NoteBro"></a><br>Capture and organize your ideas</p>
 
 ## Creativity
 
-| | App | What it does |
-| --- | --- | --- |
-| <a href="https://pixel.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/PixelBro.png" alt="" width="48"></a> | [PixelBro](https://pixel.brosuite.net) | Image editing |
-| <a href="https://reel.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/ReelBro.png" alt="" width="48"></a> | [ReelBro](https://reel.brosuite.net) | Video editing |
-| <a href="https://sound.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/SoundBro.png" alt="" width="48"></a> | [SoundBro](https://sound.brosuite.net) | Audio editing and production |
+<p><a href="https://pixel.brosuite.net"><img src="https://brosuite.net/icons/PixelBro.png" alt="" width="48"></a> <a href="https://pixel.brosuite.net"><img src="https://img.shields.io/badge/START%20PixelBro-db2777?style=for-the-badge" alt="START PixelBro"></a><br>Image editing</p>
+<p><a href="https://reel.brosuite.net"><img src="https://brosuite.net/icons/ReelBro.png" alt="" width="48"></a> <a href="https://reel.brosuite.net"><img src="https://img.shields.io/badge/START%20ReelBro-dc2626?style=for-the-badge" alt="START ReelBro"></a><br>Video editing</p>
+<p><a href="https://sound.brosuite.net"><img src="https://brosuite.net/icons/SoundBro.png" alt="" width="48"></a> <a href="https://sound.brosuite.net"><img src="https://img.shields.io/badge/START%20SoundBro-9333ea?style=for-the-badge" alt="START SoundBro"></a><br>Audio editing and production</p>
 
 ## Entertainment & Utilities
 
-| | App | What it does |
-| --- | --- | --- |
-| <a href="https://play.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/PlayBro.png" alt="" width="48"></a> | [PlayBro](https://play.brosuite.net) | Music and video player with audio visualizations |
-| <a href="https://space.brosuite.net" target="_blank"><img src="https://brosuite.net/icons/SpaceBro.png" alt="" width="48"></a> | [SpaceBro](https://space.brosuite.net) | Storage management |
-| <a href="https://brosuite.net/surfbro/" target="_blank"><img src="https://brosuite.net/surfbro/surfbro-icon.png" alt="" width="48"></a> | [SurfBro](https://brosuite.net/surfbro/) | Browser extension for cleaner browsing |
+<p><a href="https://play.brosuite.net"><img src="https://brosuite.net/icons/PlayBro.png" alt="" width="48"></a> <a href="https://play.brosuite.net"><img src="https://img.shields.io/badge/START%20PlayBro-0891b2?style=for-the-badge" alt="START PlayBro"></a><br>Music and video player with audio visualizations</p>
+<p><a href="https://space.brosuite.net"><img src="https://brosuite.net/icons/SpaceBro.png" alt="" width="48"></a> <a href="https://space.brosuite.net"><img src="https://img.shields.io/badge/START%20SpaceBro-4f46e5?style=for-the-badge" alt="START SpaceBro"></a><br>Storage management</p>
+<p><a href="https://brosuite.net/surfbro/"><img src="https://brosuite.net/surfbro/surfbro-icon.png" alt="" width="48"></a> <a href="https://brosuite.net/surfbro/"><img src="https://img.shields.io/badge/START%20SurfBro-0f766e?style=for-the-badge" alt="START SurfBro"></a><br>Browser extension for cleaner browsing</p>
 
 ## Philosophy
 
